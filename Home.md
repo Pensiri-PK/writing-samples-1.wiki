@@ -12,3 +12,5 @@
 
 
 Welcome to the writing-samples-1 wiki!
+
+[pensiri@softever.co.th](mailto:pensiri@softever.co.th)
